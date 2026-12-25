@@ -1,20 +1,24 @@
 const projectGrid = document.getElementById("project-grid");
 
+function escapeHTML(value = "") {
+  return String(value).replace(/[&<>"']/g, char => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;"
+  })[char]);
+}
+
 function renderProjects() {
   if (!Array.isArray(projects) || projects.length === 0) {
-    projectGrid.innerHTML = '<div class="empty-projects">Your projects will appear here once you add them in <strong>js/projects.js</strong>.</div>';
+    projectGrid.innerHTML = '<div class="empty-projects">Your projects will be showcased here.<br><strong>Add your first project in js/projects.js.</strong></div>';
     return;
   }
-
   projectGrid.innerHTML = projects.map((project, index) => {
     const safeLink = project.link || "#";
     const external = safeLink.startsWith("http");
     return `
       <article class="project-card">
-        <a class="project-image-wrap" href="${safeLink}" ${external ? 'target="_blank" rel="noopener"' : ""} aria-label="View ${project.title}">
-          <img src="${project.image}" alt="${project.title} project preview" loading="lazy"
+        <a class="project-image-wrap" href="${safeLink}" ${external ? 'target="_blank" rel="noopener"' : ""} aria-label="View ${escapeHTML(project.title)}">
+          <img src="${project.image}" alt="${escapeHTML(project.title)} project preview" loading="lazy"
                onerror="this.onerror=null;this.src='assets/project-placeholder.svg';">
-          <span class="image-number">${String(index + 1).padStart(2, "0")} / ${String(projects.length).padStart(2, "0")}</span>
         </a>
         <div class="project-meta">
           <h3>${escapeHTML(project.title)}</h3>
@@ -24,12 +28,6 @@ function renderProjects() {
         ${safeLink !== "#" ? `<a class="project-link" href="${safeLink}" ${external ? 'target="_blank" rel="noopener"' : ""}>VIEW PROJECT ↗</a>` : ""}
       </article>`;
   }).join("");
-}
-
-function escapeHTML(value = "") {
-  return String(value).replace(/[&<>"']/g, char => ({
-    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;"
-  })[char]);
 }
 
 const menuToggle = document.querySelector(".menu-toggle");
