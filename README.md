@@ -115,3 +115,7 @@ The project category filter uses a compact dropdown. Selecting “All Projects�
 - The default “All” view initially displays 6 project cards.
 - “View More” expands the grid to show all projects; “View Less” collapses it again.
 - Selecting a specific category displays all projects in that category.
+
+
+## Project category navigation
+Category navigation uses tab-style buttons (not a dropdown). The default All tab initially shows 6 projects with View More / View Less controls. Selecting a specific category shows all projects in that category.
