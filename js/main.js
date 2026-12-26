@@ -7,7 +7,7 @@ function escapeHTML(value = "") {
   })[char]);
 }
 
-const INITIAL_PROJECT_LIMIT = 6;
+const INITIAL_PROJECT_LIMIT = 4;
 let activeProjectCategory = "All";
 let showAllProjects = false;
 
@@ -73,14 +73,8 @@ function renderProjects(category = "All") {
 }
 
 function updateViewMore(visibleCount, totalCount, isCollapsed) {
-  let control = document.getElementById("project-view-more");
-  if (!control) {
-    control = document.createElement("div");
-    control.id = "project-view-more";
-    control.className = "project-view-more";
-    const section = projectGrid.closest("section") || projectGrid.parentElement;
-    section.appendChild(control);
-  }
+  const control = document.getElementById("project-view-more");
+  if (!control) return;
 
   if (activeProjectCategory !== "All" || totalCount <= INITIAL_PROJECT_LIMIT) {
     control.innerHTML = "";
@@ -94,17 +88,21 @@ function updateViewMore(visibleCount, totalCount, isCollapsed) {
     : `<p>Showing all ${totalCount} projects</p><button class="button button-outline" type="button" id="view-less-projects">View Less <span aria-hidden="true">↑</span></button>`;
 
   const moreButton = document.getElementById("view-more-projects");
-  if (moreButton) moreButton.addEventListener("click", () => {
-    showAllProjects = true;
-    renderProjects("All");
-  });
+  if (moreButton) {
+    moreButton.addEventListener("click", () => {
+      showAllProjects = true;
+      renderProjects("All");
+    });
+  }
 
   const lessButton = document.getElementById("view-less-projects");
-  if (lessButton) lessButton.addEventListener("click", () => {
-    showAllProjects = false;
-    renderProjects("All");
-    projectGrid.scrollIntoView({ behavior: "smooth", block: "start" });
-  });
+  if (lessButton) {
+    lessButton.addEventListener("click", () => {
+      showAllProjects = false;
+      renderProjects("All");
+      projectGrid.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  }
 }
 
 const menuToggle = document.querySelector(".menu-toggle");

@@ -130,3 +130,70 @@ h1{font-size:clamp(43px,5.2vw,70px);line-height:1.12;max-width:760px;margin:0}.h
   }
   .filter-button{padding:9px 11px;font-size:9px}
 }
+
+/* Final project controls: category tabs + expansion directly below the grid */
+.project-filters{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:14px;
+  margin:-18px 0 35px;
+}
+.filter-button{
+  appearance:none;
+  border:2px solid #d0d2cb;
+  background:transparent;
+  color:#646a62;
+  padding:16px 28px;
+  min-height:58px;
+  font:600 16px "DM Sans",sans-serif;
+  line-height:1.35;
+  cursor:pointer;
+  border-radius:7px;
+  white-space:normal;
+  transition:background .2s,border-color .2s,color .2s;
+}
+.filter-button:hover,
+.filter-button.active{
+  background:#20251f;
+  border-color:#20251f;
+  color:#fff;
+}
+.filter-button:focus-visible{
+  outline:2px solid var(--green);
+  outline-offset:3px;
+}
+.project-view-more{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  width:100%;
+  padding:36px 0 8px;
+  clear:both;
+}
+.project-view-more[hidden]{display:none}
+.project-view-more p{
+  margin:0;
+  color:var(--muted);
+  font-size:12px;
+}
+.project-view-more .button{
+  cursor:pointer;
+  min-width:150px;
+  justify-content:center;
+}
+@media(max-width:760px){
+  .project-filters{
+    gap:9px;
+    margin-top:-5px;
+    margin-bottom:27px;
+  }
+  .filter-button{
+    padding:11px 15px;
+    min-height:44px;
+    font-size:12px;
+  }
+  .project-view-more{padding-top:26px}
+}
