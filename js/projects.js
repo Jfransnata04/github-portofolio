@@ -13,7 +13,8 @@ const projects = [
     solution: "The proposed experience combines educational content, fish care services, fish discovery, and personal activity history in a single mobile interface.",
     role: "UI/UX Designer. Contributed to user experience research, user-flow planning, wireframing, interface design, and interactive prototyping.",
     process: "User Persona → User Journey → Task Flow → Wireframing → Navigation Mapping → UI Design → Interactive Prototyping.",
-    tools: ["Figma"], projectUrl: "https://www.figma.com/design/x9vpEzExwIiALY22sUbsKY/FIshZy-Project?node-id=0-1&t=zE2kuCCXlJ36bP69-1"
+    tools: ["Figma"], projectUrl: "https://www.figma.com/design/x9vpEzExwIiALY22sUbsKY/FIshZy-Project?node-id=0-1&t=zE2kuCCXlJ36bP69-1",
+    gallery: ["assets/projects/fishy/gallery/01.webp", "assets/projects/fishy/gallery/02.webp", "assets/projects/fishy/gallery/03.webp", "assets/projects/fishy/gallery/04.webp"],
   },
   {
     id: "hyuvel", title: "HYUVEL — Creative Writing Community Platform", category: "UI/UX & Product Design",
@@ -24,7 +25,8 @@ const projects = [
     solution: "The interface brings together onboarding, daily inspiration, writing-project collections, reading content, and community-oriented navigation.",
     role: "UI/UX Designer. Contributed to the mobile interface design and the organization of a user-friendly experience across the app's main features.",
     process: "Concept Development → UI Structure → Interface Design → Screen Layout Design → Prototype Development.",
-    tools: ["Figma"], projectUrl: "https://www.figma.com/design/TYpORwxJn4lvYn7pPST1Fx/Hyuvei-Project?node-id=0-1&t=NzY9Hak904mvNZYK-1"
+    tools: ["Figma"], projectUrl: "https://www.figma.com/design/TYpORwxJn4lvYn7pPST1Fx/Hyuvei-Project?node-id=0-1&t=NzY9Hak904mvNZYK-1",
+    gallery: ["assets/projects/hyuvel/gallery/01.webp", "assets/projects/hyuvel/gallery/02.webp"],
   },
   {
     id: "cardz", title: "CARDZ — Business Card Design & Printing App", category: "UI/UX & Product Design",
@@ -35,7 +37,8 @@ const projects = [
     solution: "The proposed app combines design inspiration, customizable templates, card creation, order history, community features, and account management.",
     role: "UI/UX Designer. Contributed to application interface design, user navigation structure, and the overall user experience.",
     process: "Concept Development → User Flow → Wireframing → UI Design → Interactive Prototyping.",
-    tools: ["Figma"], projectUrl: "https://www.figma.com/design/SDElzc52u2Tu4i30r0PJgu/Cardz?node-id=0-1&t=zz2omZV1fAsXm3Ro-1"
+    tools: ["Figma"], projectUrl: "https://www.figma.com/design/SDElzc52u2Tu4i30r0PJgu/Cardz?node-id=0-1&t=zz2omZV1fAsXm3Ro-1",
+    gallery: ["assets/projects/cardz/gallery/01.webp", "assets/projects/cardz/gallery/02.webp", "assets/projects/cardz/gallery/03.webp"],
   },
   {
     id: "krealogi", title: "Krealogi — Digital Craft Learning Platform", category: "UI/UX & Product Design",
@@ -46,7 +49,8 @@ const projects = [
     solution: "The platform concept combines online courses, learning materials, saved courses, community interaction, and reward-based learning.",
     role: "UI/UX Designer. Contributed to interface design and learning-experience structure across desktop and mobile platforms.",
     process: "User Flow Planning → Information Architecture → Wireframing → UI Design → Responsive Interface Design → Prototyping.",
-    tools: ["Figma"], projectUrl: "https://docs.google.com/document/d/1LYXEYBsIcSQhxoDRaJIjR5U3zugtfOwbr1lCBN4nu7U/edit?tab=t.0"
+    tools: ["Figma"], projectUrl: "https://docs.google.com/document/d/1LYXEYBsIcSQhxoDRaJIjR5U3zugtfOwbr1lCBN4nu7U/edit?tab=t.0",
+    gallery: ["assets/projects/krealogi/gallery/01.webp", "assets/projects/krealogi/gallery/02.webp", "assets/projects/krealogi/gallery/03.webp", "assets/projects/krealogi/gallery/04.webp"],
   },
   {
     id: "beehive-fnb", title: "Beehive F&B — Revenue & Expenditure Process Modeling", category: "Business Analysis & Process",
@@ -57,7 +61,8 @@ const projects = [
     solution: "BPMN diagrams and process documentation were developed to make the workflows, responsible roles, documents, risks, and control points easier to understand.",
     role: "Business Process Analyst. Contributed to process mapping, BPMN modeling, activity documentation, and risk and control identification.",
     process: "Business Process Identification → Activity Analysis → Workflow Mapping → BPMN Modeling → Risk & Control Analysis → Documentation.",
-    tools: ["Draw.io", "Microsoft Excel"], projectUrl: "https://drive.google.com/drive/u/0/folders/1GppI7BXppV7hL5WdSGkvKdzUvQN3EviD"
+    tools: ["Draw.io", "Microsoft Excel"], projectUrl: "https://drive.google.com/drive/u/0/folders/1GppI7BXppV7hL5WdSGkvKdzUvQN3EviD",
+    gallery: ["assets/projects/beehive-fnb/gallery/01.webp", "assets/projects/beehive-fnb/gallery/02.webp", "assets/projects/beehive-fnb/gallery/03.webp"],
   },
   {
     id: "hampiness", title: "Hampiness — E-Commerce System Analysis & Design", category: "Systems Analysis & Design",
@@ -68,7 +73,8 @@ const projects = [
     solution: "The proposed system organizes vendor discovery, product browsing, shopping cart, checkout, payment, order tracking, and order history.",
     role: "System Analyst & UI/UX Designer. Contributed to problem analysis, system modeling, process design, and mobile interface development.",
     process: "Problem Identification → Fishbone Analysis → System Requirements → DFD Modeling → Sequence Diagram → UI Design → Transaction Flow Design.",
-    tools: ["Draw.io", "Figma"], projectUrl: "https://docs.google.com/document/d/1ApVHLsv0Gqahuh3Y3VM2_HdydLAGDQi05JaMXdhZmuA/edit?tab=t.0"
+    tools: ["Draw.io", "Figma"], projectUrl: "https://docs.google.com/document/d/1ApVHLsv0Gqahuh3Y3VM2_HdydLAGDQi05JaMXdhZmuA/edit?tab=t.0",
+    gallery: ["assets/projects/hampiness/gallery/01.webp", "assets/projects/hampiness/gallery/02.webp", "assets/projects/hampiness/gallery/03.webp", "assets/projects/hampiness/gallery/04.webp"],
   },
   {
     id: "oracle-database", title: "Oracle Database — Relational Database Design & SQL", category: "Software Development & Database",
@@ -79,7 +85,8 @@ const projects = [
     solution: "Relational tables were implemented with validation constraints, followed by SQL queries using filtering, aggregation, date formatting, and grouping to generate transaction reports.",
     role: "Database Developer. Responsible for database table creation, constraint implementation, SQL query development, and data analysis.",
     process: "Database Design → Table Creation → Constraint Implementation → Data Validation → SQL Query Development → Query Execution & Result Analysis.",
-    tools: ["Oracle Database", "SQL"], projectUrl: "https://docs.google.com/document/d/1t6Sj2DUAa5sXSxcdacIGcfGaBDYR0Wq4v9mNaM9e9iI/edit?tab=t.0"
+    tools: ["Oracle Database", "SQL"], projectUrl: "https://docs.google.com/document/d/1t6Sj2DUAa5sXSxcdacIGcfGaBDYR0Wq4v9mNaM9e9iI/edit?tab=t.0",
+    gallery: ["assets/projects/oracle-database/gallery/01.webp", "assets/projects/oracle-database/gallery/02.webp", "assets/projects/oracle-database/gallery/03.webp", "assets/projects/oracle-database/gallery/04.webp"],
   },
   {
     id: "vibeon", title: "VibeOn — Mobile Application Testing & Quality Assurance", category: "Software Testing & QA",
@@ -90,7 +97,8 @@ const projects = [
     solution: "Test cases were prepared and executed to assess application behavior. A defect in the rating feature was identified, documented, and verified after its resolution.",
     role: "Software Tester. Contributed to test-case preparation, functional testing, defect identification, bug reporting, and testing evaluation.",
     process: "Test Planning → Test Case Design → Functional Testing → Bug Identification → Bug Reporting → Defect Verification → Testing Evaluation.",
-    tools: ["VibeOn App", "Test Case Documentation", "Bug Report Documentation"], projectUrl: "https://docs.google.com/document/d/1uhI0t7w8VdoSoIyQjnpfORp3bVTH7K-zHeU1SQhQm-k/edit?tab=t.ehr4dk9evg6"
+    tools: ["VibeOn App", "Test Case Documentation", "Bug Report Documentation"], projectUrl: "https://docs.google.com/document/d/1uhI0t7w8VdoSoIyQjnpfORp3bVTH7K-zHeU1SQhQm-k/edit?tab=t.ehr4dk9evg6",
+    gallery: ["assets/projects/vibeon/gallery/01.webp", "assets/projects/vibeon/gallery/02.webp", "assets/projects/vibeon/gallery/03.webp"],
   },
   {
     id: "timeless-cuisine", title: "Timeless Cuisine — Restaurant Management & Ordering System", category: "Systems Analysis & Design",
@@ -101,7 +109,8 @@ const projects = [
     solution: "The project models an integrated ordering experience covering food browsing, order details, payment, and coordination with restaurant operations.",
     role: "System Analyst & UI/UX Designer. Contributed to business-process analysis, system modeling, order-workflow design, and user-interface development.",
     process: "Requirement Analysis → System Modeling → Context Diagram → Data Flow Diagram → Sequence Diagram → UI Design → Order Workflow Design.",
-    tools: ["Draw.io", "Figma"], projectUrl: "https://docs.google.com/document/d/17qeNVdfC3Xmv1O2rcdLsZxsvF4J1_KSzeu7TzSeVpNs/edit?tab=t.0"
+    tools: ["Draw.io", "Figma"], projectUrl: "https://docs.google.com/document/d/17qeNVdfC3Xmv1O2rcdLsZxsvF4J1_KSzeu7TzSeVpNs/edit?tab=t.0",
+    gallery: ["assets/projects/timeless-cuisine/gallery/01.webp", "assets/projects/timeless-cuisine/gallery/02.webp", "assets/projects/timeless-cuisine/gallery/03.webp"],
   },
   {
     id: "impactpath", title: "ImpactPath — Green Career Web Platform", category: "Software Development & Database",
@@ -112,7 +121,8 @@ const projects = [
     solution: "The platform brings together user registration, company profiles, green job listings, and job-application management.",
     role: "Web Developer. Contributed to website development, interface implementation, database design, and user-registration functionality.",
     process: "Requirement Analysis → Database Design → ERD Modeling → Frontend Development → Backend Integration → Website Implementation.",
-    tools: ["HTML", "CSS", "JavaScript", "PHP", "MySQL"], projectUrl: "https://www.canva.com/design/DAG7Fxn-ZjA/CUEr9Q6iy-Smk8fNiUetew/edit"
+    tools: ["HTML", "CSS", "JavaScript", "PHP", "MySQL"], projectUrl: "https://www.canva.com/design/DAG7Fxn-ZjA/CUEr9Q6iy-Smk8fNiUetew/edit",
+    gallery: ["assets/projects/impactpath/gallery/01.webp", "assets/projects/impactpath/gallery/02.webp", "assets/projects/impactpath/gallery/03.webp", "assets/projects/impactpath/gallery/04.webp"],
   },
   {
     id: "kopi-jago", title: "Kopi Jago — Customer-Driven Menu Innovation System", category: "Systems Analysis & Design",
@@ -123,7 +133,8 @@ const projects = [
     solution: "A structured database and interface prototype were designed to support idea submission, ingredient management, R&D reviews, menu trials, community voting, and product feedback.",
     role: "Database Designer & System Analyst. Responsible for conceptual and logical database modeling, ERD design, and translating business requirements into structured data relationships.",
     process: "Business Requirement Analysis → Entity Identification → Conceptual ERD → Logical ERD → Relational Database Design → Interface Design.",
-    tools: ["Draw.io", "Figma", "Oracle SQL"], projectUrl: "https://www.canva.com/design/DAG2h1ZzICQ/L3_GAt4PgulB4wWvisOEzQ/edit"
+    tools: ["Draw.io", "Figma", "Oracle SQL"], projectUrl: "https://www.canva.com/design/DAG2h1ZzICQ/L3_GAt4PgulB4wWvisOEzQ/edit",
+    gallery: ["assets/projects/kopi-jago/gallery/01.webp", "assets/projects/kopi-jago/gallery/02.webp", "assets/projects/kopi-jago/gallery/03.webp"],
   },
   {
     id: "medicare-plus", title: "MediCare+ — AI-Powered Healthcare Assistant", category: "AI & Data Analytics",
@@ -134,7 +145,8 @@ const projects = [
     solution: "The application concept includes conversational symptom assistance, image-based skin analysis, health insights, reminders, weather information, and pharmacy discovery.",
     role: "AI & Application Development Team Member. Collaborated with the team on identifying relevant AI use cases, shaping healthcare-assistance features, and considering how technologies such as conversational AI and image analysis could support the application concept.",
     process: "Problem Identification → AI Use Case Analysis → Technology Selection → Application Design → AI Integration Concept → Feature Development → Testing.",
-    tools: ["Python", "Google Cloud AI", "Firebase", "OpenCV", "NLP Models", "Figma"], projectUrl: "https://www.canva.com/design/DAGnZbqjKeY/LeD4Y9POMB6zgki3M-5RWA/edit"
+    tools: ["Python", "Google Cloud AI", "Firebase", "OpenCV", "NLP Models", "Figma"], projectUrl: "https://www.canva.com/design/DAGnZbqjKeY/LeD4Y9POMB6zgki3M-5RWA/edit",
+    gallery: ["assets/projects/medicare-plus/gallery/01.webp", "assets/projects/medicare-plus/gallery/02.webp", "assets/projects/medicare-plus/gallery/03.webp"],
   },
   {
     id: "leafcare", title: "LeafCare — Plant Care Management System", category: "Systems Analysis & Design",
@@ -145,7 +157,8 @@ const projects = [
     solution: "The system concept covers account registration, plant management, care tracking, product purchasing, consultation booking, and order management.",
     role: "System Analyst & UI/UX Designer. Responsible for requirement analysis, system modeling, workflow design, and application interface design.",
     process: "Requirement Gathering → Use Case Modeling → Activity Diagram → System Workflow Analysis → UI/UX Design → System Documentation.",
-    tools: ["Visual Paradigm", "Figma"], projectUrl: "https://docs.google.com/document/d/1YgMxNl1o-JBGSWLYu9uvCIna_7y1k2Fb_ryELJ7EmL8/edit?usp=sharing"
+    tools: ["Visual Paradigm", "Figma"], projectUrl: "https://docs.google.com/document/d/1YgMxNl1o-JBGSWLYu9uvCIna_7y1k2Fb_ryELJ7EmL8/edit?usp=sharing",
+    gallery: ["assets/projects/leafcare/gallery/01.webp", "assets/projects/leafcare/gallery/02.webp", "assets/projects/leafcare/gallery/03.webp"],
   },
   {
     id: "e-mova", title: "E-MOVA — Smart Mobility Project Planning", category: "Business & Project Management",
@@ -156,7 +169,8 @@ const projects = [
     solution: "The project developed a structured plan for an integrated electric-mobility platform, including business feasibility, product requirements, scheduling, resource planning, and risk assessment.",
     role: "Project Planning & Management Team Member. Contributed to business-case development, project-scope definition, financial feasibility analysis, backlog planning, scheduling, and risk management.",
     process: "Business Case Analysis → Scope Definition → Financial Feasibility → Product Backlog → WBS → Gantt Chart → Critical Path Analysis → Risk Planning.",
-    tools: ["Microsoft Excel", "Google Sheets", "PowerPoint", "Figma", "Notion"], projectUrl: "https://www.canva.com/design/DAHKjGXrDcI/4txno41ykKPRadocApbETw/edit"
+    tools: ["Microsoft Excel", "Google Sheets", "PowerPoint", "Figma", "Notion"], projectUrl: "https://www.canva.com/design/DAHKjGXrDcI/4txno41ykKPRadocApbETw/edit",
+    gallery: ["assets/projects/e-mova/gallery/01.webp", "assets/projects/e-mova/gallery/02.webp", "assets/projects/e-mova/gallery/03.webp", "assets/projects/e-mova/gallery/04.webp"],
   },
   {
     id: "football-data", title: "Football Data — Performance Analytics Dashboard", category: "AI & Data Analytics",
@@ -167,7 +181,8 @@ const projects = [
     solution: "The data was organized and analyzed using Pivot Tables, calculations, and dashboard visualizations to compare team performance and football statistics.",
     role: "Data Analyst. Responsible for data organization, data modeling, Pivot Table development, statistical analysis, and dashboard visualization.",
     process: "Data Collection → Data Cleaning → Data Structuring → Pivot Table Development → Statistical Analysis → Data Visualization → Insight Generation.",
-    tools: ["Microsoft Excel"], projectUrl: "https://drive.google.com/drive/folders/10qm-Cd_jBoMfofgIfJvyyavPFMVJ0NVE"
+    tools: ["Microsoft Excel"], projectUrl: "https://drive.google.com/drive/folders/10qm-Cd_jBoMfofgIfJvyyavPFMVJ0NVE",
+    gallery: ["assets/projects/football-data/gallery/01.webp", "assets/projects/football-data/gallery/02.webp", "assets/projects/football-data/gallery/03.webp"],
   },
   {
     id: "heritage-ai", title: "Heritage AI — AI-Powered Marketing Workspace", category: "AI & Data Analytics",
@@ -178,7 +193,8 @@ const projects = [
     solution: "The proposed workspace connects campaign planning, visual inspiration, prompt management, AI-assisted content production, social publishing, influencer collaboration, and cross-platform performance analytics.",
     role: "System Analyst & Project Documentation. Contributed to system analysis and documentation for the integrated marketing workspace concept.",
     process: "Marketing Workflow Analysis → Requirement Definition → System Design → AI Integration Planning → Platform Integration Design → Documentation.",
-    tools: ["Figma", "Visual Paradigm", "Microsoft Word", "Google Gemini / Vertex AI"], projectUrl: "https://www.canva.com/design/DAHeO74BFdE/mmDG4Ls3AyhD30LNop0Wag/edit"
+    tools: ["Figma", "Visual Paradigm", "Microsoft Word", "Google Gemini / Vertex AI"], projectUrl: "https://www.canva.com/design/DAHeO74BFdE/mmDG4Ls3AyhD30LNop0Wag/edit",
+    gallery: ["assets/projects/heritage-ai/gallery/01.webp", "assets/projects/heritage-ai/gallery/02.webp", "assets/projects/heritage-ai/gallery/03.webp", "assets/projects/heritage-ai/gallery/04.webp"],
   },
   {
     id: "moodle-aws", title: "Moodle — AWS Cloud Architecture Design", category: "Cloud Computing",
@@ -201,7 +217,8 @@ const projects = [
     solution: "The concept includes an interactive accessibility map, detailed facility information, mobility-based filters, and community reporting to support more informed travel planning.",
     role: "UI/UX Design & System Analysis. Contributed to the design and analysis of the inclusive mobility application concept.",
     process: "Accessibility Problem Analysis → User & Requirement Consideration → Information Structure → System Analysis → UI/UX Design → Prototype Development.",
-    tools: ["Figma", "Visual Paradigm"], projectUrl: "https://www.figma.com/design/POo1Q0oIA62QW6hFIlNgdJ/AKSA-by-Masha-Team?node-id=0-1&t=oEs00LpU51wPeupa-1"
+    tools: ["Figma", "Visual Paradigm"], projectUrl: "https://www.figma.com/design/POo1Q0oIA62QW6hFIlNgdJ/AKSA-by-Masha-Team?node-id=0-1&t=oEs00LpU51wPeupa-1",
+    gallery: ["assets/projects/aksa/gallery/01.webp"],
   },
   {
     id: "nusachain", title: "NusaChain — AI-Assisted Food Distribution Platform", category: "AI & Data Analytics",
@@ -212,7 +229,8 @@ const projects = [
     solution: "The proposed platform centralizes operational information, monitors shipment and inventory conditions, identifies high-risk stock, and supports AI-assisted redistribution decisions based on availability and regional demand.",
     role: "UI/UX Design & System Analysis. Contributed to the design and analysis of the proposed food-distribution management platform.",
     process: "Supply-Chain Problem Analysis → Requirement Analysis → Dashboard & Information Design → System Analysis → AI-Assisted Feature Design → Prototype Development.",
-    tools: ["Figma", "Visual Paradigm"], projectUrl: "https://www.figma.com/slides/ltxZphlsuZrLm5bxKdGqiz/NusaChain?node-id=69-194&t=WMXtfBswUSjAZZkB-0"
+    tools: ["Figma", "Visual Paradigm"], projectUrl: "https://www.figma.com/slides/ltxZphlsuZrLm5bxKdGqiz/NusaChain?node-id=69-194&t=WMXtfBswUSjAZZkB-0",
+    gallery: ["assets/projects/nusachain/gallery/01.webp", "assets/projects/nusachain/gallery/02.webp", "assets/projects/nusachain/gallery/03.webp"],
   },
   {
     id: "groundsup", title: "GroundsUp — Circular Economy Business Model", category: "Business & Project Management",

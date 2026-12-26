@@ -26,6 +26,7 @@ if (!project) {
   document.title = `${project.title} — Jhosep Fransnata`;
   const link = safeExternalUrl(project.projectUrl || "");
   const tools = Array.isArray(project.tools) ? project.tools : [];
+  const gallery = Array.isArray(project.gallery) ? project.gallery : [];
   const sections = [
     ["Project Overview", project.overview],
     ["The Challenge", project.problem],
@@ -41,6 +42,7 @@ if (!project) {
       <h1>${escapeHTML(project.title)}<span class="period">.</span></h1>
       <p class="detail-summary">${escapeHTML(project.description || "")}</p>
       <div class="detail-cover"><img src="${escapeHTML(project.cover || "assets/project-placeholder.svg")}" alt="${escapeHTML(project.title)} cover image" onerror="this.onerror=null;this.src='assets/project-placeholder.svg';"></div>
+      ${gallery.length ? `<section class="documentation-gallery"><div class="gallery-heading"><p class="eyebrow">PROJECT DOCUMENTATION</p><h2>Behind the <span class="serif">project.</span></h2><p>Selected screens, diagrams, and supporting materials from this project.</p></div><div class="documentation-grid">${gallery.map((src, i) => `<a class="documentation-item" href="${escapeHTML(src)}" target="_blank" rel="noopener noreferrer" aria-label="Open documentation image ${i+1}"><img src="${escapeHTML(src)}" alt="${escapeHTML(project.title)} documentation ${i+1}" loading="lazy"><span>VIEW IMAGE ↗</span></a>`).join("")}</div></section>` : ""}
     </section>
     <div class="detail-content">
       <div class="detail-story">
