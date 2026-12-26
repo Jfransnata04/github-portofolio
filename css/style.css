@@ -131,25 +131,26 @@ h1{font-size:clamp(43px,5.2vw,70px);line-height:1.12;max-width:760px;margin:0}.h
   .filter-button{padding:9px 11px;font-size:9px}
 }
 
-/* Final project controls: category tabs + expansion directly below the grid */
+
+/* Compact responsive project category tabs */
 .project-filters{
   display:flex;
   flex-wrap:wrap;
   align-items:center;
-  gap:14px;
+  gap:8px;
   margin:-18px 0 35px;
 }
 .filter-button{
   appearance:none;
-  border:2px solid #d0d2cb;
+  border:1px solid #cbd0c5;
   background:transparent;
-  color:#646a62;
-  padding:16px 28px;
-  min-height:58px;
-  font:600 16px "DM Sans",sans-serif;
-  line-height:1.35;
+  color:#62695f;
+  padding:10px 15px;
+  min-height:40px;
+  font:600 11px "DM Sans",sans-serif;
+  line-height:1.3;
   cursor:pointer;
-  border-radius:7px;
+  border-radius:3px;
   white-space:normal;
   transition:background .2s,border-color .2s,color .2s;
 }
@@ -168,32 +169,32 @@ h1{font-size:clamp(43px,5.2vw,70px);line-height:1.12;max-width:760px;margin:0}.h
   flex-direction:column;
   align-items:center;
   justify-content:center;
-  gap:12px;
+  gap:10px;
   width:100%;
-  padding:36px 0 8px;
+  padding:28px 0 8px;
   clear:both;
 }
 .project-view-more[hidden]{display:none}
 .project-view-more p{
   margin:0;
   color:var(--muted);
-  font-size:12px;
+  font-size:11px;
 }
 .project-view-more .button{
   cursor:pointer;
-  min-width:150px;
+  min-width:135px;
   justify-content:center;
 }
 @media(max-width:760px){
   .project-filters{
-    gap:9px;
+    gap:7px;
     margin-top:-5px;
-    margin-bottom:27px;
+    margin-bottom:25px;
   }
   .filter-button{
-    padding:11px 15px;
-    min-height:44px;
-    font-size:12px;
+    padding:8px 11px;
+    min-height:34px;
+    font-size:10px;
   }
-  .project-view-more{padding-top:26px}
+  .project-view-more{padding-top:22px}
 }

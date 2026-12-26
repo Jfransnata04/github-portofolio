@@ -127,3 +127,7 @@ Category navigation uses tab-style buttons (not a dropdown). The default All tab
 - The “View More” control is placed directly below the project grid and expands the remaining cards downward.
 - “View Less” collapses the grid back to 4 cards.
 - Selecting a category shows all projects in that category without the All-view limit.
+
+
+## Latest project controls fix
+The project tab buttons use compact responsive sizing. In the default All category, the first 4 projects appear initially. A View More control is created directly below the project grid and expands the listing to all projects. View Less collapses the listing back to 4. Category-specific filters show all projects in that category.

@@ -73,7 +73,15 @@ function renderProjects(category = "All") {
 }
 
 function updateViewMore(visibleCount, totalCount, isCollapsed) {
-  const control = document.getElementById("project-view-more");
+  let control = document.getElementById("project-view-more");
+
+  // Create the control directly after the project grid if it is not present in HTML.
+  if (!control && projectGrid) {
+    control = document.createElement("div");
+    control.id = "project-view-more";
+    control.className = "project-view-more";
+    projectGrid.insertAdjacentElement("afterend", control);
+  }
   if (!control) return;
 
   if (activeProjectCategory !== "All" || totalCount <= INITIAL_PROJECT_LIMIT) {
