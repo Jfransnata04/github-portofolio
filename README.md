@@ -97,3 +97,14 @@ Use one of these category labels consistently:
 - Business & Project Management
 
 Project covers were extracted from the generated cover images included in the supplied project document. The existing Home, About Me, Experience, Skills, and Contact content has been retained.
+
+
+## CV and certifications
+- Replace `assets/cv/Jhosep-Fransnata-CV.pdf` when updating your CV.
+- AWS Academy badge images are stored in `assets/certifications/`.
+- Badge images are intentionally displayed compactly in the About Me section.
+- One uploaded Machine Learning Foundations image was a duplicate, so it is displayed only once.
+- AWS Academy Cloud Foundations is listed as a text credential because no separate badge image was supplied.
+
+## Project category filter
+The project category filter uses a compact dropdown. Selecting “All Projects” displays all project cards.

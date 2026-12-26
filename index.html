@@ -19,7 +19,10 @@
       <a href="#about">About Me</a>
       <a href="#projects">Project</a>
     </nav>
-    <a class="button button-dark header-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    <div class="header-actions">
+      <a class="button button-outline header-cv" href="assets/cv/Jhosep-Fransnata-CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+      <a class="button button-dark header-contact" href="#contact">Contact Me <span aria-hidden="true">↗</span></a>
+    </div>
     <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
   </header>
 
@@ -50,8 +53,8 @@
         <h2>About <span class="serif">me.</span></h2>
       </div>
       <div class="about-content">
-        <p class="about-lead">I’m an Information Systems student at BINUS University with an interest in connecting technology, data, and business needs.</p>
-        <p class="about-body">I have explored system development, database management, cloud computing, and IT support through academic projects and organizational experiences. I enjoy solving problems, coordinating projects, and collaborating with people from different backgrounds. I’m continuously developing my technical and communication skills through hands-on learning.</p>
+        <p class="about-lead">I’m an Information Systems student at BINUS University with experience across system development, database management, cloud computing, and IT support.</p>
+        <p class="about-body">Through academic and collaborative projects, I have worked on systems analysis and design, business process modeling, web development, software testing, and cloud architecture planning. Alongside technical learning, my campus and organizational activities have strengthened my communication, teamwork, leadership, and project coordination skills.</p>
 
         <div class="subsection-label">EDUCATION</div>
         <div class="education-row">
@@ -61,11 +64,12 @@
 
         <div class="subsection-label">SKILLS & TECHNOLOGIES</div>
         <div class="skills-list">
-          <div><span>Core</span><p>Systems Analysis & Design, Business Process Modeling, Database Design, System Testing, Project Coordination</p></div>
-          <div><span>Technical</span><p>Web Development, SQL, Data Analysis, Cloud Computing, UI/UX Prototyping, SDLC, Cloud Architecting</p></div>
-          <div><span>Tools</span><p>AWS, Oracle Database, SAP, MySQL, Figma, Draw.io, Visual Paradigm, Tableau, Excel, Python, HTML, CSS, JavaScript, PHP</p></div>
-          <div><span>Professional</span><p>Communication, Teamwork, Leadership, Adaptability, Critical Thinking, Time Management</p></div>
+          <div><span>Core Competencies</span><p>Systems Analysis & Design, Business Process Modeling, Database Design & Management, System Testing & Validation, Problem Solving, Project Coordination</p></div>
+          <div><span>Technical Skills</span><p>Web Development, SQL, Data Analysis, Cloud Computing, UI/UX Prototyping, SDLC, Cloud Architecting, Cloud Data Engineering, Cloud Machine Learning</p></div>
+          <div><span>Tools & Technologies</span><p>AWS, Oracle Database, SAP, MySQL, Figma, Draw.io, Visual Paradigm, Tableau, Microsoft Excel, PowerPoint, Python, HTML, CSS, JavaScript, PHP</p></div>
+          <div><span>Professional Skills</span><p>Communication, Teamwork & Collaboration, Leadership, Time Management, Adaptability, Critical Thinking, Attention to Detail, Organizational Skills</p></div>
         </div>
+        <p class="language-note"><strong>Languages:</strong> Bahasa Indonesia (Native) · English</p>
 
         <div class="subsection-label">EXPERIENCE & ACTIVITIES</div>
         <div class="experience-list">
@@ -93,33 +97,29 @@
         </div>
 
         <div class="subsection-label">CERTIFICATIONS & HIGHLIGHTS</div>
-        <div class="experience-list">
-          <article>
-            <div>
-              <strong>AWS Academy Graduate — Cloud Foundations</strong>
-              <span>Cloud computing fundamentals and AWS foundational concepts.</span>
-            </div>
+        <div class="certification-grid">
+          <article class="certification-card">
+            <img src="assets/certifications/aws-cloud-architecting.webp" alt="AWS Academy Cloud Architecting training badge" loading="lazy">
+            <div><strong>AWS Academy Graduate — Cloud Architecting</strong><span>Training Badge</span></div>
           </article>
-          <article>
-            <div>
-              <strong>SIS Excellence Awardee 2026</strong>
-              <span>Academic recognition from BINUS University.</span>
-            </div>
+          <article class="certification-card">
+            <img src="assets/certifications/aws-machine-learning-foundations.webp" alt="AWS Academy Machine Learning Foundations training badge" loading="lazy">
+            <div><strong>AWS Academy Graduate — Machine Learning Foundations</strong><span>Training Badge</span></div>
           </article>
-          <article>
-            <div>
-              <strong>Mini AI Engineering Bootcamp</strong>
-              <span>HIMSISFO BINUS University in collaboration with Sarana AI.</span>
-            </div>
+          <article class="certification-card">
+            <img src="assets/certifications/aws-data-engineering.webp" alt="AWS Academy Data Engineering training badge" loading="lazy">
+            <div><strong>AWS Academy Graduate — Data Engineering</strong><span>Training Badge</span></div>
           </article>
-          <article>
-            <div>
-              <strong>Competition & Design Participation</strong>
-              <span>ITechno Cup UI/UX Competition · Billions UB Mini Case Competition · Gemastik XIX User Experience Design · Protoathon International Prototype Design Competition · IBCC Ganesha Business Festival 2026.</span>
-            </div>
+          <article class="certification-card certification-text-only">
+            <div class="certification-mark">AWS</div>
+            <div><strong>AWS Academy Graduate — Cloud Foundations</strong><span>Training completion listed on CV</span></div>
           </article>
         </div>
-      </div>
+        <div class="experience-list certification-highlights">
+          <article><div><strong>SIS Excellence Awardee 2026</strong><span>Academic recognition from BINUS University.</span></div></article>
+          <article><div><strong>Mini AI Engineering Bootcamp</strong><span>HIMSISFO BINUS University in collaboration with Sarana AI.</span></div></article>
+          <article><div><strong>Competition & Design Participation</strong><span>ITechno Cup UI/UX Competition · Billions UB Mini Case Competition · Gemastik XIX User Experience Design · Protoathon International Prototype Design Competition · IBCC Ganesha Business Festival 2026.</span></div></article>
+        </div>
     </section>
 
     <section class="projects-section section-space" id="projects">
@@ -128,14 +128,14 @@
           <div><p class="eyebrow">A SELECTION OF MY WORK</p><h2>Selected <span class="serif">projects.</span></h2></div>
           <p class="projects-intro">A collection of academic, personal, and collaborative projects. I’ll continue adding project details and outcomes here.</p>
         </div>
-        <div class="project-filters" id="project-filters" aria-label="Filter projects by category"></div>
+        <div class="project-filter-row"><label for="project-category-select">Browse projects by category</label><div class="project-filters" id="project-filters" aria-label="Filter projects by category"></div></div>
         <div class="project-grid" id="project-grid" aria-live="polite"></div>
         <p class="project-note">Project details are being curated. Please check back for updates.</p>
       </div>
     </section>
 
     <section class="contact-section section-wrap section-space" id="contact">
-      <div class="contact-top"><p class="eyebrow">GET IN TOUCH</p><span>LET'S CONNECT ↗</span></div>
+      <div class="contact-top"><p class="eyebrow">GET IN TOUCH</p><div class="contact-top-actions"><span>LET'S CONNECT ↗</span><a class="button button-outline" href="assets/cv/Jhosep-Fransnata-CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a></div></div>
       <h2>Let’s start a<br><span class="serif">conversation.</span></h2>
       <p class="contact-copy">Feel free to reach out for professional connections, collaboration, or opportunities to exchange ideas.</p>
       <div class="contact-links">

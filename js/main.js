@@ -10,17 +10,12 @@ function escapeHTML(value = "") {
 function renderFilters(active = "All") {
   if (!filterContainer) return;
   const categories = ["All", ...new Set(projects.map(project => project.category).filter(Boolean))];
-  filterContainer.innerHTML = categories.map(category => `
-    <button class="filter-button ${category === active ? "active" : ""}"
-      type="button" data-category="${escapeHTML(category)}" aria-pressed="${category === active}">
-      ${escapeHTML(category)}
-    </button>`).join("");
-  filterContainer.querySelectorAll("button").forEach(button => {
-    button.addEventListener("click", () => {
-      renderFilters(button.dataset.category);
-      renderProjects(button.dataset.category);
-    });
-  });
+  filterContainer.innerHTML = `
+    <select id="project-category-select" class="project-category-select" aria-label="Select project category">
+      ${categories.map(category => `<option value="${escapeHTML(category)}" ${category === active ? "selected" : ""}>${category === "All" ? "All Projects" : escapeHTML(category)}</option>`).join("")}
+    </select>`;
+  const select = filterContainer.querySelector("select");
+  select.addEventListener("change", () => renderProjects(select.value));
 }
 
 function renderProjects(category = "All") {
