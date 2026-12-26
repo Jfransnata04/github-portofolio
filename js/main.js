@@ -7,26 +7,48 @@ function escapeHTML(value = "") {
   })[char]);
 }
 
+const INITIAL_PROJECT_LIMIT = 6;
+let activeProjectCategory = "All";
+let showAllProjects = false;
+
 function renderFilters(active = "All") {
   if (!filterContainer) return;
   const categories = ["All", ...new Set(projects.map(project => project.category).filter(Boolean))];
-  filterContainer.innerHTML = `
-    <select id="project-category-select" class="project-category-select" aria-label="Select project category">
-      ${categories.map(category => `<option value="${escapeHTML(category)}" ${category === active ? "selected" : ""}>${category === "All" ? "All Projects" : escapeHTML(category)}</option>`).join("")}
-    </select>`;
-  const select = filterContainer.querySelector("select");
-  select.addEventListener("change", () => renderProjects(select.value));
+  filterContainer.innerHTML = categories.map(category => `
+    <button class="filter-button ${category === active ? "active" : ""}"
+      type="button" data-category="${escapeHTML(category)}" aria-pressed="${category === active}">
+      ${escapeHTML(category)}
+    </button>`).join("");
+
+  filterContainer.querySelectorAll("button").forEach(button => {
+    button.addEventListener("click", () => {
+      activeProjectCategory = button.dataset.category;
+      showAllProjects = false;
+      renderFilters(activeProjectCategory);
+      renderProjects(activeProjectCategory);
+    });
+  });
 }
 
 function renderProjects(category = "All") {
   if (!projectGrid) return;
-  const visibleProjects = category === "All" ? projects : projects.filter(project => project.category === category);
-  if (!visibleProjects.length) {
+  const matchingProjects = category === "All"
+    ? projects
+    : projects.filter(project => project.category === category);
+
+  const shouldLimit = category === "All" && !showAllProjects;
+  const visibleProjects = shouldLimit
+    ? matchingProjects.slice(0, INITIAL_PROJECT_LIMIT)
+    : matchingProjects;
+
+  if (!matchingProjects.length) {
     projectGrid.innerHTML = `<div class="empty-projects">${projects.length ? "No projects in this category yet." : 'Your projects will be showcased here.<br><strong>Add your first project in js/projects.js.</strong>'}</div>`;
     const note = document.querySelector(".project-note");
     if (note) note.hidden = projects.length > 0;
+    updateViewMore(0, 0, false);
     return;
   }
+
   const note = document.querySelector(".project-note");
   if (note) note.hidden = true;
   projectGrid.innerHTML = visibleProjects.map(project => {
@@ -46,6 +68,43 @@ function renderProjects(category = "All") {
         <p class="project-description">${escapeHTML(project.description || "Explore the project details and process.")}</p>
       </article>`;
   }).join("");
+
+  updateViewMore(visibleProjects.length, matchingProjects.length, shouldLimit);
+}
+
+function updateViewMore(visibleCount, totalCount, isCollapsed) {
+  let control = document.getElementById("project-view-more");
+  if (!control) {
+    control = document.createElement("div");
+    control.id = "project-view-more";
+    control.className = "project-view-more";
+    const section = projectGrid.closest("section") || projectGrid.parentElement;
+    section.appendChild(control);
+  }
+
+  if (activeProjectCategory !== "All" || totalCount <= INITIAL_PROJECT_LIMIT) {
+    control.innerHTML = "";
+    control.hidden = true;
+    return;
+  }
+
+  control.hidden = false;
+  control.innerHTML = isCollapsed
+    ? `<p>Showing ${visibleCount} of ${totalCount} projects</p><button class="button button-outline" type="button" id="view-more-projects">View More <span aria-hidden="true">↓</span></button>`
+    : `<p>Showing all ${totalCount} projects</p><button class="button button-outline" type="button" id="view-less-projects">View Less <span aria-hidden="true">↑</span></button>`;
+
+  const moreButton = document.getElementById("view-more-projects");
+  if (moreButton) moreButton.addEventListener("click", () => {
+    showAllProjects = true;
+    renderProjects("All");
+  });
+
+  const lessButton = document.getElementById("view-less-projects");
+  if (lessButton) lessButton.addEventListener("click", () => {
+    showAllProjects = false;
+    renderProjects("All");
+    projectGrid.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
 }
 
 const menuToggle = document.querySelector(".menu-toggle");

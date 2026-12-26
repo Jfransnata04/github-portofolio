@@ -108,3 +108,10 @@ Project covers were extracted from the generated cover images included in the su
 
 ## Project category filter
 The project category filter uses a compact dropdown. Selecting “All Projects” displays all project cards.
+
+
+## Project listing behavior
+- Category filters are displayed as buttons.
+- The default “All” view initially displays 6 project cards.
+- “View More” expands the grid to show all projects; “View Less” collapses it again.
+- Selecting a specific category displays all projects in that category.
